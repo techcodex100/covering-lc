@@ -76,7 +76,7 @@ async def generate_pdf(data: FormData):
     c.drawString(80, 725, data.name)
     c.drawString(180, 725, data.address)
     c.drawString(400, 655, data.lc_no)
-    c.drawString(120, 620, data.lc_date)
+    c.drawString(110, 620, data.lc_date)
     c.drawString(240, 620, data.bank_name_place)
     c.drawString(100, 540, data.shipping_bill_no)
 
@@ -84,10 +84,10 @@ async def generate_pdf(data: FormData):
     y_start = 465
     line_gap = 16
 
-    c.setFont("Helvetica-Bold", 12)
+    #c.setFont("Helvetica-Bold", 12)
     #c.drawString(300, y_start + 20, "Document")
-    c.drawString(320, y_start + 20, "Original")
-    c.drawString(400, y_start + 20, "Copies")
+    #c.drawString(320, y_start + 20, "Original")
+    #c.drawString(400, y_start + 20, "Copies")
     c.setFont("Helvetica", 12)
 
     documents = [
